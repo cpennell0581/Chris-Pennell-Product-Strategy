@@ -476,6 +476,7 @@
     /* ── Next work ── */
     #next-work { display: grid; grid-template-columns: 1fr 1fr; height: clamp(320px, 38vw, 420px); overflow: hidden; position: relative; border-bottom: 1px solid rgba(26,26,26,.08); text-decoration: none; color: inherit; }
     .next-panel { overflow: hidden; position: relative; background: linear-gradient(135deg, #1A1018 0%, #0E0A14 100%); display: flex; align-items: flex-end; padding: 48px; }
+    .next-panel-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
     .next-panel-word { position: absolute; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(80px, 12vw, 160px); line-height: 1; letter-spacing: -.03em; color: rgba(255,255,255,.07); bottom: -10px; left: 32px; pointer-events: none; }
     .next-info { display: flex; flex-direction: column; justify-content: center; padding: 64px; background: #FAFAF9; transition: background .3s; }
     #next-work:hover .next-info { background: #F4F1EE; }
@@ -1126,7 +1127,8 @@
 <!-- ══════════════════════════════════════════════════════ -->
 <a href="jintronix.html" id="next-work">
   <div class="next-panel">
-    <div class="next-panel-word">JX</div>
+    <img class="next-panel-image" src="https://cpennell0581.github.io/chris-pennell-healthcare-ai-portfolio/images/jintronix-background-clinical.jpg" alt="Jintronix clinical rehabilitation platform" loading="lazy" decoding="async">
+    <div class="next-panel-word" aria-hidden="true">JX</div>
   </div>
   <div class="next-info">
     <div class="next-eyebrow">Next Case Study</div>
